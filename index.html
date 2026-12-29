@@ -1,82 +1,120 @@
 <!doctype html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080d18">
-<title>Third Intermediate | Um Al-Rabeein</title>
-<meta name="description" content="Third Intermediate — Um Al-Rabeein School for Distinguished Students.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;700;800&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#6b3f2a">
+<title>الصف الثالث المتوسط | ثانوية أم الربيعين للمتميزين</title>
 <style>
-:root{--bg:#080d18;--panel:#101b2d;--line:#25364e;--white:#f1f6ff;--muted:#9aaac0;--blue:#8bbcff;--cyan:#79dce8;--mono:"DM Mono",monospace;--sans:"Manrope",sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:var(--sans);overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 50% 15%,#142c4c 0,transparent 50%),linear-gradient(120deg,#080d18,#0b1423 60%,#080d18)}
-a{color:inherit}.wrap{width:min(1080px,calc(100% - 36px));margin:auto}
-header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
-.brand{display:flex;align-items:center;gap:11px;text-decoration:none}.mark{width:36px;height:36px;border:1px solid #6d9fda;border-radius:10px;display:grid;place-items:center;color:var(--cyan);font-weight:800;font-size:12px}.brand b{display:block;font-size:10px;letter-spacing:1.5px}.brand small{display:block;margin-top:4px;color:#8191a8;font:9px var(--mono);letter-spacing:1px}
-.status{font:9px var(--mono);letter-spacing:1px;color:#a8b7ca}.status i{display:inline-block;width:6px;height:6px;border-radius:50%;background:#79dfc3;margin-right:8px;box-shadow:0 0 9px #79dfc3}
-.hero{min-height:calc(88svh - 76px);display:grid;place-items:center;text-align:center;position:relative;padding:70px 0 58px}
-.hero:before,.hero:after{content:"";position:absolute;width:min(68vw,560px);aspect-ratio:1;border:1px solid #8bbcff12;border-radius:50%;pointer-events:none}.hero:after{width:min(48vw,390px);border-color:#8bbcff0d}
-.hero-content{position:relative;z-index:1}
-.kicker{display:inline-block;border:1px solid #ffffff20;border-radius:30px;padding:9px 14px;color:#b5c7df;background:#101b2d99;font:9px var(--mono);letter-spacing:1.5px;animation:fade .8s both}
-h1{font-size:clamp(43px,9vw,94px);line-height:.98;letter-spacing:-.075em;margin:30px 0 18px;font-weight:800}
-h1 span{display:block;animation:rise .9s cubic-bezier(.2,.75,.2,1) both}h1 span+span{animation-delay:.16s;background:linear-gradient(100deg,#f1f6ff,#8bbcff,#79dce8);background-clip:text;-webkit-background-clip:text;color:transparent}
-.school{font-size:clamp(10px,1.6vw,13px);letter-spacing:.22em;color:#b3c2d6}.arabic{font:13px "Noto Sans Arabic",sans-serif;color:#91a3bc;margin-top:12px}
-.motto{margin-top:30px;color:#a8b8ce;font:10px var(--mono);letter-spacing:.2em}.motto b{color:var(--cyan);font-weight:400;padding:0 9px}
-.audio-box{display:flex;align-items:center;justify-content:center;gap:13px;margin:34px auto 0;padding:12px 16px;border:1px solid #719bd34a;border-radius:7px;background:#12233a9c;width:max-content;max-width:100%}
-.audio-btn{border:1px solid #7caee7;background:#1a3556;color:#eef6ff;border-radius:50%;width:38px;height:38px;font-size:15px;cursor:pointer}
-.audio-label{text-align:left}.audio-label strong{display:block;font:10px var(--mono);letter-spacing:1px}.audio-label small{display:block;color:#91a4bd;font-size:10px;margin-top:4px}
-.hint{font-size:9px;color:#71849d;margin-top:11px}
-section.gallery{padding:45px 0 76px}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:22px}.eyebrow{font:9px var(--mono);letter-spacing:2px;color:var(--cyan)}h2{font-size:clamp(25px,4vw,38px);margin:8px 0 0;letter-spacing:-1.5px}.section-note{color:#8799b1;font-size:11px}
-.photos{display:grid;grid-template-columns:1.25fr 1fr;gap:15px}.photo{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:10px;background:#111c2d;min-height:230px}.photo img{display:block;width:100%;height:100%;min-height:230px;object-fit:cover;opacity:.83;transition:transform .6s ease,opacity .4s ease}.photo:hover img{transform:scale(1.035);opacity:1}.photo span{position:absolute;bottom:0;left:0;right:0;padding:38px 18px 16px;background:linear-gradient(transparent,#07101fe8);font-size:12px;letter-spacing:.04em}
-.message{margin:22px 0 65px;padding:30px;border:1px solid var(--line);border-radius:10px;background:linear-gradient(120deg,#12223a99,#0c1728aa);text-align:center}.message p{font-size:clamp(18px,3vw,26px);font-weight:700;letter-spacing:-.5px;margin:0}.message small{display:block;color:#9aacc3;margin-top:10px;font:10px var(--mono);letter-spacing:1.5px}
-footer{border-top:1px solid #ffffff15;padding:20px 0 28px;display:flex;justify-content:space-between;gap:14px;color:#74869e;font:9px var(--mono);letter-spacing:1px}
-@keyframes rise{from{transform:translateY(35px);opacity:0}to{transform:translateY(0);opacity:1}}@keyframes fade{from{opacity:0}to{opacity:1}}
-@media(max-width:620px){.wrap{width:calc(100% - 30px)}.status{font-size:8px}.hero{min-height:76svh;padding:55px 0}.photos{grid-template-columns:1fr}.photo,.photo img{min-height:210px}.section-note{display:none}.message{padding:24px 16px}footer{font-size:8px;flex-wrap:wrap}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+:root{--cream:#f7efe2;--paper:#fffaf1;--brown:#5d3929;--rust:#a95735;--gold:#c79a4b;--olive:#68704b;--ink:#34271f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+header{min-height:78vh;display:grid;place-items:center;text-align:center;padding:48px 20px;color:#fff8ed;
+background:linear-gradient(135deg,rgba(55,35,25,.88),rgba(117,65,39,.76)),url('https://cdn.prod.website-files.com/5bde18f9327a5bd1624c0efa/698d85bea9635a60219c073d_Schlechte%20Luft%20in%20Klassenzimmern%20und%20ihre%20Folgen%20-%20air-Q.png') center/cover}
+.hero{max-width:850px;animation:rise .9s ease both}
+.mark{display:inline-block;border:1px solid #e5c98f;border-radius:99px;padding:5px 18px;color:#f4dcae;background:#38271f88}
+h1{font-size:clamp(2.2rem,7vw,4.8rem);line-height:1.25;margin:20px 0 8px}
+.hero p{font-size:clamp(1rem,2.5vw,1.25rem);color:#f6e8d2}
+main{max-width:1050px;margin:auto;padding:36px 18px}
+section{background:var(--paper);border:1px solid #eadbc5;border-radius:22px;padding:clamp(20px,4vw,34px);margin:22px 0;box-shadow:0 12px 35px #5d392910}
+h2{color:var(--brown);margin-top:0;font-size:1.55rem}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px}
+.gallery img{width:100%;height:220px;object-fit:cover;border-radius:15px;background:#e8dac6}
+.audio-panel{background:linear-gradient(135deg,#efe0c9,#f8edda);border:1px solid #ddc39b;border-radius:17px;padding:18px}
+button{border:0;border-radius:999px;background:var(--rust);color:white;padding:12px 22px;font-size:1rem;font-weight:bold;cursor:pointer}
+button:hover{background:var(--brown)}
+audio{width:100%;margin-top:12px}
+.lyrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}
+.verse{background:#fffdf8;border-right:4px solid var(--gold);border-radius:12px;padding:14px 16px}
+.verse p{margin:0 0 7px}
+.note{font-size:.9rem;color:#755f4c}
+footer{text-align:center;padding:26px;color:#755f4c}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<div class="wrap">
 <header>
-<a class="brand" href="#"><span class="mark">03</span><span><b>THIRD INTERMEDIATE</b><small>UM AL-RABEEIN · MOSUL</small></span></a>
-<div class="status"><i></i> CLASS COMMUNITY · 2026</div>
+ <div class="hero">
+  <span class="mark">ثانوية أم الربيعين للمتميزين</span>
+  <h1>الصف الثالث المتوسط</h1>
+  <p>مساحة تجمعنا على العلم والتعاون والتميّز</p>
+ </div>
 </header>
-<main class="hero">
-<div class="hero-content">
-<div class="kicker">A YEAR TO REMEMBER · 2026—2027</div>
-<h1><span>THIRD</span><span>INTERMEDIATE</span></h1>
-<div class="school">UM AL-RABEEIN SCHOOL FOR DISTINGUISHED STUDENTS</div>
-<div class="arabic" dir="rtl">ثانوية أم الربيعين للمتميزين</div>
-<div class="motto">LEARN <b>✦</b> ACHIEVE <b>✦</b> EXCEL</div>
-<div class="audio-box">
-<button class="audio-btn" id="play" type="button" aria-label="Play Iraqi national anthem">▶</button>
-<div class="audio-label"><strong>النشيد الوطني العراقي</strong><small>موطني · IRAQ NATIONAL ANTHEM</small></div>
-</div>
-<div class="hint">اضغط تشغيل للاستماع · Tap to play</div>
-<audio id="anthem" preload="none">
-<source src="https://upload.wikimedia.org/wikipedia/commons/1/16/United_States_Navy_Band_-_Mawtini.ogg" type="audio/ogg">
-</audio>
-</div>
+<main>
+ <section>
+  <h2>أهلاً بكم في صفّنا</h2>
+  <p>هنا نتابع أخبار الصف، وفعالياتنا المدرسية، ونشارك لحظات التعلّم والإنجاز بروحٍ واحدة.</p>
+ </section>
+ <section>
+  <h2>من أجواء الدراسة</h2>
+  <div class="gallery">
+   <img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/5bde18f9327a5bd1624c0efa/698d85bea9635a60219c073d_Schlechte%20Luft%20in%20Klassenzimmern%20und%20ihre%20Folgen%20-%20air-Q.png" alt="صورة توضيحية لصف دراسي">
+   <img loading="lazy" decoding="async" src="https://static.wixstatic.com/media/95fddb_420b2d7c8f1e42c5ac31c7418140dee4~mv2.png/v1/fill/w_980%2Ch_551%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/95fddb_420b2d7c8f1e42c5ac31c7418140dee4~mv2.png" alt="كتب وأدوات دراسية">
+  </div>
+  <p class="note">الصور المعروضة توضيحية عامة وليست صوراً لطلبة الصف.</p>
+ </section>
+ <section>
+  <h2>النشيد الوطني العراقي</h2>
+  <div class="audio-panel">
+   <p><strong>موطني</strong> — مع عرض كلمات النشيد أثناء الاستماع.</p>
+   <button id="toggle" type="button">تشغيل النشيد</button>
+   <audio id="anthem" preload="none" controls>
+    <source src="https://upload.wikimedia.org/wikipedia/commons/1/16/United_States_Navy_Band_-_Mawtini.ogg" type="audio/ogg">
+   </audio>
+   <p class="note" id="status">يحاول الموقع بدء التشغيل تلقائياً؛ إذا منع المتصفح ذلك، اضغط زر التشغيل.</p>
+  </div>
+  <div class="lyrics" aria-label="كلمات نشيد موطني">
+   <div class="verse">
+    <p>موطني، موطني</p>
+    <p>الجلالُ والجمالُ والسناءُ والبهاءُ</p>
+    <p>في رُباك، في رُباك</p>
+    <p>والحياةُ والنجاةُ والهناءُ والرجاءُ</p>
+    <p>في هواك، في هواك</p>
+    <p>هل أراك، هل أراك</p>
+    <p>سالماً منعَّماً وغانماً مكرَّماً</p>
+    <p>هل أراك في عُلاك تبلغ السِّماك</p>
+   </div>
+   <div class="verse">
+    <p>موطني، موطني</p>
+    <p>الشبابُ لن يكلَّ همُّه أن تستقلَّ أو يبيد</p>
+    <p>نستقي من الردى ولن نكون للعدى</p>
+    <p>كالعبيد، كالعبيد</p>
+    <p>لا نريد ذلَّنا المؤبَّدا</p>
+    <p>وعيشَنا المنكَّدا</p>
+    <p>لا نريد، بل نعيد</p>
+    <p>مجدَنا التليد</p>
+   </div>
+   <div class="verse">
+    <p>موطني، موطني</p>
+    <p>الحسامُ واليراعُ لا الكلامُ والنزاعُ</p>
+    <p>رمزُنا، رمزُنا</p>
+    <p>مجدُنا وعهدُنا وواجبٌ من الوفاء</p>
+    <p>يهزُّنا، يهزُّنا</p>
+    <p>عزُّنا، عزُّنا</p>
+    <p>غايةٌ تشرفُ ورايةٌ ترفرفُ</p>
+    <p>قاهراً عداك، قاهراً عداك</p>
+    <p>موطني، موطني</p>
+   </div>
+  </div>
+ </section>
 </main>
-<section class="gallery">
-<div class="section-head"><div><div class="eyebrow">THE CLASS EXPERIENCE</div><h2>Moments of learning.</h2></div><div class="section-note">A place to learn. A year to remember.</div></div>
-<div class="photos">
-<div class="photo"><img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/5bde18f9327a5bd1624c0efa/698d85bea9635a60219c073d_Schlechte%20Luft%20in%20Klassenzimmern%20und%20ihre%20Folgen%20-%20air-Q.png" alt="Empty classroom in warm morning light"><span>OUR CLASSROOM · Where every journey begins</span></div>
-<div class="photo"><img loading="lazy" decoding="async" src="https://static.wixstatic.com/media/95fddb_420b2d7c8f1e42c5ac31c7418140dee4~mv2.png/v1/fill/w_980%2Ch_551%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/95fddb_420b2d7c8f1e42c5ac31c7418140dee4~mv2.png" alt="Books and notebooks on a study desk"><span>THE STUDY JOURNEY · Every page matters</span></div>
-</div>
-</section>
-<div class="message"><p>ONE CLASS. ONE JOURNEY. COUNTLESS MEMORIES.</p><small>OUR STORY IS JUST BEGINNING.</small></div>
-<footer><span>© 2026 · THIRD INTERMEDIATE</span><span>UNITED BY KNOWLEDGE ✳</span></footer>
-</div>
+<footer>ثانوية أم الربيعين للمتميزين · الصف الثالث المتوسط</footer>
 <script>
-const audio=document.getElementById('anthem'),btn=document.getElementById('play');
+const audio=document.getElementById('anthem');
+const btn=document.getElementById('toggle');
+const status=document.getElementById('status');
 btn.addEventListener('click',async()=>{
- if(audio.paused){try{await audio.play();btn.textContent='Ⅱ';btn.setAttribute('aria-label','Pause Iraqi national anthem')}catch(e){alert('تعذر تشغيل الصوت. تأكد من اتصال الإنترنت وحاول مرة ثانية.')}}else{audio.pause();btn.textContent='▶';btn.setAttribute('aria-label','Play Iraqi national anthem')}
+ if(audio.paused){try{await audio.play();}catch(e){status.textContent='تعذّر تشغيل الصوت؛ جرّب الضغط على زر التشغيل داخل مشغّل الصوت.'}}
+ else audio.pause();
 });
-audio.addEventListener('ended',()=>{btn.textContent='▶';btn.setAttribute('aria-label','Play Iraqi national anthem')});
+audio.addEventListener('play',()=>{btn.textContent='إيقاف النشيد';status.textContent='يُشغَّل النشيد الآن.'});
+audio.addEventListener('pause',()=>{btn.textContent='تشغيل النشيد';});
+window.addEventListener('load',async()=>{
+ try{await audio.play();status.textContent='بدأ تشغيل النشيد تلقائياً.';}
+ catch(e){status.textContent='المتصفح يمنع التشغيل التلقائي للصوت؛ اضغط «تشغيل النشيد».';}
+});
 </script>
 </body>
 </html>
