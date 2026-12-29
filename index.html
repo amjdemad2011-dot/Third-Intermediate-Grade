@@ -1,173 +1,82 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080d18">
-  <meta name="description" content="Third Intermediate — Um Al-Rabeein School for Distinguished Students. Learn, achieve, excel.">
-  <title>Third Intermediate — Um Al-Rabeein</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #080d18;
-      --panel: rgba(15, 25, 43, .62);
-      --line: rgba(171, 196, 232, .14);
-      --muted: #8493aa;
-      --white: #f2f6ff;
-      --blue: #77aaff;
-      --cyan: #75e2ee;
-      --mono: "DM Mono", monospace;
-      --sans: "Manrope", sans-serif;
-      --arabic: "Noto Sans Arabic", sans-serif;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0; min-height: 100vh; color: var(--white); font-family: var(--sans);
-      background:
-        radial-gradient(ellipse at 50% 42%, rgba(31, 75, 137, .19), transparent 39%),
-        radial-gradient(ellipse at 85% 10%, rgba(30, 92, 129, .12), transparent 28%),
-        var(--bg);
-      overflow-x: hidden;
-    }
-    body::before {
-      content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: .16;
-      background-image: linear-gradient(rgba(150,180,220,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(150,180,220,.08) 1px, transparent 1px);
-      background-size: 68px 68px; mask-image: linear-gradient(to bottom, black, transparent 88%);
-    }
-    .noise { position: fixed; inset: 0; z-index: 5; pointer-events: none; opacity: .035; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.7'/%3E%3C/svg%3E"); }
-    .ambient { position: fixed; width: 520px; height: 520px; border-radius: 50%; filter: blur(100px); opacity: .13; pointer-events: none; z-index: -1; background: #286bd0; left: calc(50% - 260px); top: 24%; animation: breathe 9s ease-in-out infinite alternate; }
-    @keyframes breathe { from { transform: scale(.8); opacity: .09; } to { transform: scale(1.2); opacity: .18; } }
-    .topbar { width: min(1180px, calc(100% - 52px)); margin: auto; height: 88px; display: flex; align-items: center; justify-content: space-between; position: relative; z-index: 3; }
-    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
-    .brand-mark { width: 36px; height: 36px; display: grid; place-items: center; border: 1px solid rgba(130,177,255,.5); border-radius: 11px; color: var(--cyan); font-size: 12px; font-weight: 800; letter-spacing: -.8px; box-shadow: 0 0 24px rgba(72,145,255,.12), inset 0 0 14px rgba(72,145,255,.08); }
-    .brand-copy { line-height: 1.15; }
-    .brand-copy strong { display: block; font-size: 10px; letter-spacing: 1.65px; font-weight: 800; }
-    .brand-copy span { display: block; color: #74849b; font: 9px var(--mono); letter-spacing: 1px; margin-top: 4px; }
-    .top-note { color: #8090a8; font: 10px var(--mono); letter-spacing: 1.5px; text-transform: uppercase; display: flex; align-items: center; gap: 10px; }
-    .live-dot { width: 6px; height: 6px; border-radius: 50%; background: #79dfc3; box-shadow: 0 0 12px #79dfc3; }
-    main { min-height: calc(100svh - 150px); display: grid; place-items: center; padding: 46px 24px 80px; }
-    .hero { width: min(1040px, 100%); text-align: center; position: relative; }
-    .orbit { width: min(620px, 86vw); aspect-ratio: 1; border: 1px solid rgba(129,171,230,.09); border-radius: 50%; position: absolute; left: 50%; top: 47%; transform: translate(-50%,-50%); pointer-events: none; }
-    .orbit::before, .orbit::after { content: ""; position: absolute; border: 1px solid rgba(129,171,230,.08); border-radius: 50%; inset: 9%; }
-    .orbit::after { inset: 20%; border-color: rgba(129,171,230,.07); }
-    .orbit-line { position: absolute; width: 8px; height: 8px; background: #8fc7ff; border-radius: 50%; left: 13%; top: 24%; box-shadow: 0 0 18px 4px rgba(90,164,255,.5); }
-    .eyebrow { display: inline-flex; align-items: center; gap: 11px; padding: 9px 13px; border: 1px solid var(--line); border-radius: 99px; color: #a8bad3; background: rgba(13,23,40,.55); font: 9px var(--mono); letter-spacing: 1.65px; text-transform: uppercase; position: relative; }
-    .eyebrow::before { content: ""; width: 5px; height: 5px; background: var(--cyan); border-radius: 50%; box-shadow: 0 0 10px var(--cyan); }
-    h1 { margin: 31px 0 0; font-size: clamp(45px, 8.2vw, 94px); line-height: .98; letter-spacing: -.075em; font-weight: 800; position: relative; }
-    .title-line { display: block; overflow: hidden; padding: 0 .05em .09em; }
-    .title-line span { display: inline-block; }
-    .title-line.accent { color: transparent; background: linear-gradient(100deg, #e9f4ff 4%, #8cbcff 47%, #75e2ee 93%); background-clip: text; -webkit-background-clip: text; }
-    .school { color: #a6b5ca; font-size: clamp(10px, 1.4vw, 13px); letter-spacing: .32em; text-transform: uppercase; margin-top: 25px; position: relative; }
-    .school b { color: #e6efff; font-weight: 600; }
-    .arabic-name { margin-top: 12px; font-family: var(--arabic); font-size: 13px; color: #8292a9; letter-spacing: 0; position: relative; }
-    .tagline { margin: 36px auto 0; display: flex; justify-content: center; align-items: center; gap: 16px; color: #9eacc0; font: 10px var(--mono); letter-spacing: .24em; position: relative; }
-    .tagline i { display: block; width: 3px; height: 3px; background: #72cfe2; border-radius: 50%; box-shadow: 0 0 9px #72cfe2; }
-    .actions { display: flex; justify-content: center; margin-top: 43px; position: relative; }
-    .enter { border: 1px solid rgba(137,184,255,.43); background: linear-gradient(115deg, rgba(56,105,176,.22), rgba(30,61,102,.16)); color: #e8f2ff; min-width: 174px; padding: 15px 20px; border-radius: 5px; text-decoration: none; font: 10px var(--mono); letter-spacing: 2px; text-transform: uppercase; display: inline-flex; justify-content: center; align-items: center; gap: 18px; transition: .3s ease; box-shadow: 0 8px 35px rgba(36,99,184,.08), inset 0 0 18px rgba(109,168,255,.05); }
-    .enter:hover { transform: translateY(-3px); border-color: rgba(137,210,255,.85); box-shadow: 0 10px 35px rgba(36,133,218,.2), inset 0 0 20px rgba(109,168,255,.1); }
-    .enter span:last-child { font-size: 17px; line-height: 10px; color: var(--cyan); }
-    .scroll-cue { margin-top: 63px; color: #63738a; font: 8px var(--mono); letter-spacing: 2px; text-transform: uppercase; display: flex; align-items: center; justify-content: center; gap: 12px; position: relative; }
-    .scroll-cue::before, .scroll-cue::after { content: ""; width: 34px; height: 1px; background: linear-gradient(90deg, transparent, #536b89); }
-    .scroll-cue::after { transform: rotate(180deg); }
-    .bottom { width: min(1180px, calc(100% - 52px)); margin: 0 auto; border-top: 1px solid rgba(153,180,219,.1); padding: 20px 0 25px; display: flex; justify-content: space-between; align-items: center; color: #65758b; font: 9px var(--mono); letter-spacing: 1.1px; text-transform: uppercase; }
-    .bottom .year { color: #8495ad; }
-    .bottom .motto { color: #7f91aa; }
-    .reveal { opacity: 0; transform: translateY(22px); }
-    .cursor-glow { position: fixed; width: 260px; height: 260px; border-radius: 50%; pointer-events: none; z-index: 0; background: radial-gradient(circle, rgba(76,143,235,.075), transparent 68%); transform: translate(-50%,-50%); }
-    @media (max-width: 600px) {
-      .topbar { height: 72px; width: calc(100% - 34px); }
-      .top-note { font-size: 8px; letter-spacing: .8px; }
-      main { min-height: calc(100svh - 132px); padding: 32px 18px 54px; }
-      h1 { font-size: clamp(43px, 12vw, 68px); }
-      .school { letter-spacing: .18em; line-height: 1.8; }
-      .tagline { gap: 10px; letter-spacing: .12em; font-size: 9px; }
-      .scroll-cue { margin-top: 52px; }
-      .bottom { width: calc(100% - 34px); gap: 12px; font-size: 8px; }
-      .bottom .motto { display: none; }
-      .orbit { width: 100vw; }
-    }
-    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d18">
+<title>Third Intermediate | Um Al-Rabeein</title>
+<meta name="description" content="Third Intermediate — Um Al-Rabeein School for Distinguished Students.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;700;800&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080d18;--panel:#101b2d;--line:#25364e;--white:#f1f6ff;--muted:#9aaac0;--blue:#8bbcff;--cyan:#79dce8;--mono:"DM Mono",monospace;--sans:"Manrope",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:var(--sans);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 50% 15%,#142c4c 0,transparent 50%),linear-gradient(120deg,#080d18,#0b1423 60%,#080d18)}
+a{color:inherit}.wrap{width:min(1080px,calc(100% - 36px));margin:auto}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none}.mark{width:36px;height:36px;border:1px solid #6d9fda;border-radius:10px;display:grid;place-items:center;color:var(--cyan);font-weight:800;font-size:12px}.brand b{display:block;font-size:10px;letter-spacing:1.5px}.brand small{display:block;margin-top:4px;color:#8191a8;font:9px var(--mono);letter-spacing:1px}
+.status{font:9px var(--mono);letter-spacing:1px;color:#a8b7ca}.status i{display:inline-block;width:6px;height:6px;border-radius:50%;background:#79dfc3;margin-right:8px;box-shadow:0 0 9px #79dfc3}
+.hero{min-height:calc(88svh - 76px);display:grid;place-items:center;text-align:center;position:relative;padding:70px 0 58px}
+.hero:before,.hero:after{content:"";position:absolute;width:min(68vw,560px);aspect-ratio:1;border:1px solid #8bbcff12;border-radius:50%;pointer-events:none}.hero:after{width:min(48vw,390px);border-color:#8bbcff0d}
+.hero-content{position:relative;z-index:1}
+.kicker{display:inline-block;border:1px solid #ffffff20;border-radius:30px;padding:9px 14px;color:#b5c7df;background:#101b2d99;font:9px var(--mono);letter-spacing:1.5px;animation:fade .8s both}
+h1{font-size:clamp(43px,9vw,94px);line-height:.98;letter-spacing:-.075em;margin:30px 0 18px;font-weight:800}
+h1 span{display:block;animation:rise .9s cubic-bezier(.2,.75,.2,1) both}h1 span+span{animation-delay:.16s;background:linear-gradient(100deg,#f1f6ff,#8bbcff,#79dce8);background-clip:text;-webkit-background-clip:text;color:transparent}
+.school{font-size:clamp(10px,1.6vw,13px);letter-spacing:.22em;color:#b3c2d6}.arabic{font:13px "Noto Sans Arabic",sans-serif;color:#91a3bc;margin-top:12px}
+.motto{margin-top:30px;color:#a8b8ce;font:10px var(--mono);letter-spacing:.2em}.motto b{color:var(--cyan);font-weight:400;padding:0 9px}
+.audio-box{display:flex;align-items:center;justify-content:center;gap:13px;margin:34px auto 0;padding:12px 16px;border:1px solid #719bd34a;border-radius:7px;background:#12233a9c;width:max-content;max-width:100%}
+.audio-btn{border:1px solid #7caee7;background:#1a3556;color:#eef6ff;border-radius:50%;width:38px;height:38px;font-size:15px;cursor:pointer}
+.audio-label{text-align:left}.audio-label strong{display:block;font:10px var(--mono);letter-spacing:1px}.audio-label small{display:block;color:#91a4bd;font-size:10px;margin-top:4px}
+.hint{font-size:9px;color:#71849d;margin-top:11px}
+section.gallery{padding:45px 0 76px}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:22px}.eyebrow{font:9px var(--mono);letter-spacing:2px;color:var(--cyan)}h2{font-size:clamp(25px,4vw,38px);margin:8px 0 0;letter-spacing:-1.5px}.section-note{color:#8799b1;font-size:11px}
+.photos{display:grid;grid-template-columns:1.25fr 1fr;gap:15px}.photo{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:10px;background:#111c2d;min-height:230px}.photo img{display:block;width:100%;height:100%;min-height:230px;object-fit:cover;opacity:.83;transition:transform .6s ease,opacity .4s ease}.photo:hover img{transform:scale(1.035);opacity:1}.photo span{position:absolute;bottom:0;left:0;right:0;padding:38px 18px 16px;background:linear-gradient(transparent,#07101fe8);font-size:12px;letter-spacing:.04em}
+.message{margin:22px 0 65px;padding:30px;border:1px solid var(--line);border-radius:10px;background:linear-gradient(120deg,#12223a99,#0c1728aa);text-align:center}.message p{font-size:clamp(18px,3vw,26px);font-weight:700;letter-spacing:-.5px;margin:0}.message small{display:block;color:#9aacc3;margin-top:10px;font:10px var(--mono);letter-spacing:1.5px}
+footer{border-top:1px solid #ffffff15;padding:20px 0 28px;display:flex;justify-content:space-between;gap:14px;color:#74869e;font:9px var(--mono);letter-spacing:1px}
+@keyframes rise{from{transform:translateY(35px);opacity:0}to{transform:translateY(0);opacity:1}}@keyframes fade{from{opacity:0}to{opacity:1}}
+@media(max-width:620px){.wrap{width:calc(100% - 30px)}.status{font-size:8px}.hero{min-height:76svh;padding:55px 0}.photos{grid-template-columns:1fr}.photo,.photo img{min-height:210px}.section-note{display:none}.message{padding:24px 16px}footer{font-size:8px;flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
 <body>
-  <div class="noise"></div><div class="ambient"></div><div class="cursor-glow" id="glow"></div>
-  <header class="topbar">
-    <a class="brand" href="#" aria-label="Third Intermediate home">
-      <div class="brand-mark">03</div>
-      <div class="brand-copy"><strong>THIRD INTERMEDIATE</strong><span>UM AL-RABEEIN · MOSUL</span></div>
-    </a>
-    <div class="top-note"><span class="live-dot"></span> CLASS COMMUNITY · 2026</div>
-  </header>
-
-  <main>
-    <section class="hero" aria-label="Welcome">
-      <div class="orbit"><span class="orbit-line"></span></div>
-      <div class="eyebrow reveal">A YEAR TO REMEMBER <span style="color:#63758e">/</span> 2026—2027</div>
-      <h1>
-        <span class="title-line"><span class="line-one">THIRD</span></span>
-        <span class="title-line accent"><span class="line-two">INTERMEDIATE</span></span>
-      </h1>
-      <div class="school reveal"><b>UM AL-RABEEIN</b> SCHOOL FOR DISTINGUISHED STUDENTS</div>
-      <div class="arabic-name reveal" dir="rtl">ثانوية أم الربيعين للمتميزين</div>
-      <div class="tagline reveal"><span>LEARN</span><i></i><span>ACHIEVE</span><i></i><span>EXCEL</span></div>
-      <div class="actions reveal">
-        <!-- Replace # with your group invite link when ready -->
-        <a class="enter" href="#" id="enterLink"><span>ENTER THE CLASS</span><span>↗</span></a>
-      </div>
-      <div class="scroll-cue reveal">A NEW CHAPTER BEGINS</div>
-    </section>
-  </main>
-
-  <footer class="bottom">
-    <span class="year">© 2026 · THIRD INTERMEDIATE</span>
-    <span class="motto">UNITED BY KNOWLEDGE</span>
-    <span>MADE TO EXCEL <span style="color:#75e2ee">✳</span></span>
-  </footer>
-
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script>
-    // The page remains readable if GSAP is unavailable.
-    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const glow = document.getElementById('glow');
-
-    if (!reduceMotion && window.gsap) {
-      const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
-      tl.from('.brand', { y: -14, opacity: 0, duration: .8 })
-        .from('.top-note', { y: -10, opacity: 0, duration: .6 }, '-=.5')
-        .from('.eyebrow', { y: 18, opacity: 0, duration: .8 }, '-=.25')
-        .from('.line-one', { yPercent: 115, rotate: 2, duration: 1.05 }, '-=.45')
-        .from('.line-two', { yPercent: 115, rotate: 2, duration: 1.15 }, '-=.8')
-        .from('.school, .arabic-name', { y: 16, opacity: 0, stagger: .12, duration: .7 }, '-=.55')
-        .from('.tagline', { y: 12, opacity: 0, duration: .65 }, '-=.35')
-        .from('.actions', { y: 14, opacity: 0, duration: .7 }, '-=.3')
-        .from('.scroll-cue', { opacity: 0, duration: .7 }, '-=.25')
-        .from('.bottom', { opacity: 0, y: 8, duration: .7 }, '-=.45');
-
-      gsap.to('.orbit', { rotation: 360, duration: 100, repeat: -1, ease: 'none' });
-      gsap.to('.orbit-line', { scale: 1.7, opacity: .55, duration: 1.8, yoyo: true, repeat: -1, ease: 'sine.inOut' });
-      gsap.to('.ambient', { x: 34, y: -20, duration: 8, yoyo: true, repeat: -1, ease: 'sine.inOut' });
-      gsap.to('.title-line.accent', { backgroundPosition: '200% center', duration: 7, repeat: -1, ease: 'none' });
-    } else {
-      document.querySelectorAll('.reveal').forEach(el => { el.style.opacity = 1; el.style.transform = 'none'; });
-    }
-
-    if (window.matchMedia('(pointer:fine)').matches) {
-      window.addEventListener('pointermove', e => {
-        glow.style.left = e.clientX + 'px';
-        glow.style.top = e.clientY + 'px';
-      }, { passive: true });
-    }
-
-    // Add your WhatsApp/Telegram group invitation URL here.
-    document.getElementById('enterLink').addEventListener('click', e => {
-      if (e.currentTarget.getAttribute('href') === '#') {
-        e.preventDefault();
-        alert('Add your class group invitation link to the ENTER THE CLASS button in index.html.');
-      }
-    });
-  </script>
+<div class="wrap">
+<header>
+<a class="brand" href="#"><span class="mark">03</span><span><b>THIRD INTERMEDIATE</b><small>UM AL-RABEEIN · MOSUL</small></span></a>
+<div class="status"><i></i> CLASS COMMUNITY · 2026</div>
+</header>
+<main class="hero">
+<div class="hero-content">
+<div class="kicker">A YEAR TO REMEMBER · 2026—2027</div>
+<h1><span>THIRD</span><span>INTERMEDIATE</span></h1>
+<div class="school">UM AL-RABEEIN SCHOOL FOR DISTINGUISHED STUDENTS</div>
+<div class="arabic" dir="rtl">ثانوية أم الربيعين للمتميزين</div>
+<div class="motto">LEARN <b>✦</b> ACHIEVE <b>✦</b> EXCEL</div>
+<div class="audio-box">
+<button class="audio-btn" id="play" type="button" aria-label="Play Iraqi national anthem">▶</button>
+<div class="audio-label"><strong>النشيد الوطني العراقي</strong><small>موطني · IRAQ NATIONAL ANTHEM</small></div>
+</div>
+<div class="hint">اضغط تشغيل للاستماع · Tap to play</div>
+<audio id="anthem" preload="none">
+<source src="https://upload.wikimedia.org/wikipedia/commons/1/16/United_States_Navy_Band_-_Mawtini.ogg" type="audio/ogg">
+</audio>
+</div>
+</main>
+<section class="gallery">
+<div class="section-head"><div><div class="eyebrow">THE CLASS EXPERIENCE</div><h2>Moments of learning.</h2></div><div class="section-note">A place to learn. A year to remember.</div></div>
+<div class="photos">
+<div class="photo"><img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/5bde18f9327a5bd1624c0efa/698d85bea9635a60219c073d_Schlechte%20Luft%20in%20Klassenzimmern%20und%20ihre%20Folgen%20-%20air-Q.png" alt="Empty classroom in warm morning light"><span>OUR CLASSROOM · Where every journey begins</span></div>
+<div class="photo"><img loading="lazy" decoding="async" src="https://static.wixstatic.com/media/95fddb_420b2d7c8f1e42c5ac31c7418140dee4~mv2.png/v1/fill/w_980%2Ch_551%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/95fddb_420b2d7c8f1e42c5ac31c7418140dee4~mv2.png" alt="Books and notebooks on a study desk"><span>THE STUDY JOURNEY · Every page matters</span></div>
+</div>
+</section>
+<div class="message"><p>ONE CLASS. ONE JOURNEY. COUNTLESS MEMORIES.</p><small>OUR STORY IS JUST BEGINNING.</small></div>
+<footer><span>© 2026 · THIRD INTERMEDIATE</span><span>UNITED BY KNOWLEDGE ✳</span></footer>
+</div>
+<script>
+const audio=document.getElementById('anthem'),btn=document.getElementById('play');
+btn.addEventListener('click',async()=>{
+ if(audio.paused){try{await audio.play();btn.textContent='Ⅱ';btn.setAttribute('aria-label','Pause Iraqi national anthem')}catch(e){alert('تعذر تشغيل الصوت. تأكد من اتصال الإنترنت وحاول مرة ثانية.')}}else{audio.pause();btn.textContent='▶';btn.setAttribute('aria-label','Play Iraqi national anthem')}
+});
+audio.addEventListener('ended',()=>{btn.textContent='▶';btn.setAttribute('aria-label','Play Iraqi national anthem')});
+</script>
 </body>
 </html>
